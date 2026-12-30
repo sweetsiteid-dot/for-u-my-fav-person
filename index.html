@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Happy Birthday</title>
+  <title>Happy Birthday, Angga</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -56,7 +56,6 @@
       cursor: pointer;
     }
 
-    /* Kanvas confetti emas halus */
     #confettiCanvas {
       position: fixed;
       inset: 0;
@@ -158,12 +157,12 @@
     .pin-prompt {
       font-family: var(--serif);
       font-style: italic;
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       font-weight: 600;
       color: var(--gold-soft);
       letter-spacing: 0.02em;
       text-align: center;
-      line-height: 1.15;
+      line-height: 1.18;
     }
 
     .pin-dots {
@@ -407,13 +406,6 @@
     /* =========================
        TOMBOL NAV BULAT (< / >)
        ========================= */
-    .nav-row {
-      margin-top: 16px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
     .circle-nav-btn {
       margin-top: 16px;
       width: 36px;
@@ -426,10 +418,6 @@
       place-items: center;
       transition: transform 0.16s ease, background 0.16s ease;
       box-shadow: 0 8px 18px rgba(74, 8, 15, 0.18);
-    }
-
-    .nav-row .circle-nav-btn {
-      margin-top: 0;
     }
 
     .circle-nav-btn:hover {
@@ -518,7 +506,7 @@
       font-size: 1.05rem;
       color: rgba(105, 14, 22, 0.78);
       text-align: center;
-      max-width: 330px;
+      max-width: 335px;
       line-height: 1.35;
     }
 
@@ -650,7 +638,7 @@
       font-size: 0.84rem;
       line-height: 1.58;
       color: rgba(250, 245, 239, 0.88);
-      max-width: 310px;
+      max-width: 315px;
     }
 
     .cake-btn {
@@ -674,7 +662,6 @@
       overflow: visible;
     }
 
-    /* Animasi api lilin & asap */
     .flame-group {
       transform-box: fill-box;
       transform-origin: center bottom;
@@ -981,14 +968,13 @@
       text-align: center;
     }
 
-    /* Responsif HP kecil */
     @media (max-width: 375px) {
       .pin-card {
         padding: 14px;
         gap: 12px;
       }
       .pin-prompt {
-        font-size: 0.98rem;
+        font-size: 0.96rem;
       }
       .key-btn {
         height: 32px;
@@ -1045,7 +1031,7 @@
     <section id="page-pin" class="page active" aria-label="Kunci PIN">
       <div id="pinCard" class="pin-card">
         <div class="pin-photo-wrap">
-          <img id="pinPhoto" alt="Foto utama" />
+          <img id="pinPhoto" alt="Kue ulang tahun dengan lilin menyala" referrerpolicy="no-referrer" />
         </div>
         <div class="pin-pad-wrap">
           <div id="pinPrompt" class="pin-prompt"></div>
@@ -1061,7 +1047,7 @@
       <p id="musicHeading" class="music-heading"></p>
       <div id="musicCard" class="music-card">
         <div class="cover-wrap">
-          <img id="coverPhoto" alt="Cover lagu" />
+          <img id="coverPhoto" alt="Cover lagu" referrerpolicy="no-referrer" />
         </div>
         <div class="music-info">
           <div class="track-kicker">now playing</div>
@@ -1114,12 +1100,12 @@
 
         <!-- 2: Catatan Kecil soal 2 Tahun -->
         <div class="menu-item">
-          <button class="menu-btn" type="button" data-go="page-note2" aria-label="Buka catatan dua tahun">
+          <button class="menu-btn" type="button" data-go="page-note2" aria-label="Buka catatan kecil dua tahun">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
             </svg>
           </button>
-          <span class="menu-label">year two?</span>
+          <span class="menu-label">a tiny nod</span>
         </div>
 
         <!-- 3: Tiup Lilin Interaktif -->
@@ -1174,8 +1160,8 @@
       </button>
     </section>
 
-    <!-- 5. HALAMAN NOTE 2: SELIPAN ANNIV 2TH -->
-    <section id="page-note2" class="page" aria-label="Catatan dua tahun">
+    <!-- 5. HALAMAN NOTE 2: SELIPAN TIPIS 2 TAHUN -->
+    <section id="page-note2" class="page" aria-label="Catatan kecil dua tahun">
       <div class="pill-header">
         <span id="note2Title"></span>
         <svg class="pill-heart" viewBox="0 0 24 24" aria-hidden="true">
@@ -1215,15 +1201,12 @@
               </radialGradient>
             </defs>
 
-            <!-- Cahaya hangat di balik 2 lilin -->
             <circle class="flame-halo" cx="95" cy="36" r="24" fill="url(#glowFlame)" />
             <circle class="flame-halo" cx="125" cy="36" r="24" fill="url(#glowFlame)" />
 
-            <!-- Asap setelah ditiup -->
             <path class="smoke-path" d="M95 48 C90 38, 100 30, 94 20" />
             <path class="smoke-path s2" d="M125 48 C130 38, 120 30, 126 20" />
 
-            <!-- 2 Api Lilin -->
             <g class="flame-group">
               <path d="M95 22 C88 34, 88 43, 95 45 C102 43, 102 34, 95 22Z" fill="#ffbe55" />
               <path d="M95 30 C91.5 36.5, 91.5 41.5, 95 43 C98.5 41.5, 98.5 36.5, 95 30Z" fill="#fff7dc" />
@@ -1233,11 +1216,9 @@
               <path d="M125 30 C121.5 36.5, 121.5 41.5, 125 43 C128.5 41.5, 128.5 36.5, 125 30Z" fill="#fff7dc" />
             </g>
 
-            <!-- Sumbu -->
             <line x1="95" y1="45" x2="95" y2="54" stroke="#2c0b0e" stroke-width="2" stroke-linecap="round" />
             <line x1="125" y1="45" x2="125" y2="54" stroke="#2c0b0e" stroke-width="2" stroke-linecap="round" />
 
-            <!-- Batang 2 Lilin (simbol lembut ultah + 2 tahun) -->
             <rect x="90" y="54" width="10" height="39" rx="3.5" fill="#fff6ea" />
             <line x1="90" y1="66" x2="100" y2="62" stroke="#d9b482" stroke-width="2.5" />
             <line x1="90" y1="78" x2="100" y2="74" stroke="#d9b482" stroke-width="2.5" />
@@ -1246,20 +1227,16 @@
             <line x1="120" y1="66" x2="130" y2="62" stroke="#d9b482" stroke-width="2.5" />
             <line x1="120" y1="78" x2="130" y2="74" stroke="#d9b482" stroke-width="2.5" />
 
-            <!-- Piring Kue -->
             <ellipse cx="110" cy="176" rx="84" ry="11" fill="#edd8b7" opacity="0.35" />
             <ellipse cx="110" cy="173" rx="76" ry="9" fill="#faf5ef" />
 
-            <!-- Tingkat Bawah -->
             <rect x="46" y="128" width="128" height="44" rx="10" fill="#f3e6d8" />
             <rect x="46" y="152" width="128" height="9" fill="#d9b482" opacity="0.72" />
             <path d="M46 135 Q56 146 66 135 Q76 148 86 136 Q98 148 110 136 Q122 148 134 136 Q146 147 158 136 Q167 144 174 135 L174 128 L46 128 Z" fill="#fffaf3" />
 
-            <!-- Tingkat Atas -->
             <rect x="68" y="92" width="84" height="38" rx="9" fill="#f7ede2" />
             <path d="M68 100 Q77 111 86 100 Q96 112 106 101 Q116 112 126 101 Q136 111 144 101 Q149 106 152 100 L152 92 L68 92 Z" fill="#fffaf3" />
 
-            <!-- Aksen mutiara emas -->
             <circle cx="78" cy="119" r="2.6" fill="#d9b482" />
             <circle cx="98" cy="121" r="2.6" fill="#d9b482" />
             <circle cx="122" cy="121" r="2.6" fill="#d9b482" />
@@ -1307,7 +1284,7 @@
   <!-- Lightbox Preview Foto -->
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
     <div class="lightbox-inner">
-      <img id="lightboxImg" class="lightbox-img" alt="Foto diperbesar" />
+      <img id="lightboxImg" class="lightbox-img" alt="Foto diperbesar" referrerpolicy="no-referrer" />
       <p id="lightboxCaption" class="lightbox-caption"></p>
       <div class="lightbox-controls">
         <button id="lbPrev" class="lb-btn" type="button" aria-label="Foto sebelumnya">&#8249;</button>
@@ -1320,82 +1297,121 @@
 
   <script>
     /* ======================================================
-       ATUR SEMUA NAMA & KONTEN DI SINI
-       (Kalau yang ultah Angga, tinggal tukar TO_NAME & FROM_NAME!)
+       ATUR NAMA, PIN, LAGU & FOTO DI SINI
+       Angga (him) & Noah (me)
        ====================================================== */
-    const TO_NAME = "Noah";
-    const FROM_NAME = "Angga";
+    const TO_NAME = "Angga";
+    const FROM_NAME = "Noah";
 
     const CONFIG = {
       siteTitle: `Happy Birthday, ${TO_NAME}`,
       pin: "3131",
-      pinPrompt: "our twins date?",
+      pinPrompt: "do u know? guess it",
       pairLabel: "angga & noah",
-      pinPhoto: "foto-pin.jpg",
+      pinPhoto: {
+        src: "https://images.unsplash.com/photo-1610670444950-0b29430891b4?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        fallback: "bday cake"
+      },
 
       music: {
-        heading: "Before you blow out the candles, press play on a song that still feels like us.",
-        cover: "cover-lagu.jpg",
+        heading: "Before you blow out the candles, press play on a song for your day.",
+        cover: {
+          src: "https://images.unsplash.com/photo-1788128499388-d2f282e06910?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          fallback: "lilin kecil"
+        },
         title: "Lilin Kecil",
         artist: "Monica Christiana",
         src: "lilin-kecil.mp3"
       },
 
       menuTitle: `Happy Birthday, ${TO_NAME}`,
-      menuSubtitle: "a little corner for your day — and a quiet nod to year two.",
+      menuSubtitle: "a little corner for his day — and a tiny whisper to two years.",
 
       note1: {
         title: "A Birthday Note for You",
-        tag: `birthday note · for ${TO_NAME.toLowerCase()}`,
-        body: `hai ${TO_NAME.toLowerCase()},
+        tag: `birthday note · for mas boteng`,
+        body: `hai mas boteng,
 
-selamat ulang tahun ya. nggak kerasa waktu jalan secepat ini, dan lucunya di hari yang sama kayak dulu kita mulai, sekarang kita ada di versi yang berbeda—tapi untungnya nggak benar-benar jauh.
+selamat ulang tahun ya, mas. semoga di umur baru ini hari-harimu terasa jauh lebih ringan, rezekinya lancar terus, pikiranmu nggak terlalu rame, dan hal-hal baik yang lagi kamu kejar pelan-pelan ketemu jalannya.
 
-jujur, aku senang banget sekarang kita bisa ngobrol lagi tanpa jarak yang canggung. kita memang sempat asing sebentar, sempat jalan dengan tenang di arah masing-masing, tapi karena dulu kita selesai dengan baik-baik, rasanya selalu ada ruang hangat yang nggak pernah benar-benar hilang.
+jujur, senang banget sekarang kita bisa ngobrol lagi senyaman ini setelah sempat asing sebentar. mungkin karena dulu selesai dengan baik-baik, rasanya selalu ada ruang hangat yang nggak pernah benar-benar hilang. makasih ya, boteng, pernah jadi tempat paling nyaman buat pulang—dan makasih sekarang masih mau jadi seseorang yang dekat lagi.
 
-di umur kamu yang baru ini, semoga hari-harimu terasa lebih ringan, pikiranmu lebih tenang, dan semua yang lagi kamu usahakan pelan-pelan ketemu jalannya. terima kasih ya pernah jadi tempat paling nyaman buat pulang, dan terima kasih sekarang masih mau jadi seseorang yang dekat lagi.
-
-selalu senang bisa ngerayain hari kamu, bahkan dalam bentuk kita yang sekarang.`,
+tetap jadi mas yang hangat, sabar, dan kadang nyebelin tapi selalu bisa bikin ketawa ya. selamat bertambah usia, mas boteng. selalu senang bisa ngerayain hari kamu, dalam versi kita yang sekarang.`,
         sign: `— ${FROM_NAME.toLowerCase()}`
       },
 
       note2: {
-        title: "Two Years, Different Shape",
-        tag: "almost year two",
-        body: `It’s funny how certain dates never really leave you. Today is your birthday first and always—the day worth celebrating most—but somewhere in the quiet corner of my mind, I still notice that if things hadn’t taken a detour, we would be counting year two right now.
+        title: "A Little Nod to 2y",
+        tag: "tiny whisper · almost year two",
+        body: `Today is your birthday first and always—the day worth celebrating most. Still, somewhere in the quiet corner of my mind, it’s a little funny (and kinda sweet) to realize that if our story hadn’t taken a detour, we’d be counting year two right now.
 
-We ended things gently, spent a little while as strangers, and somehow drifted back into each other’s orbit. I guess that’s what happens when two people choose kindness at the goodbye and never really forget how to care.
+We ended things gently, spent a little while as strangers, and somehow found our way back into each other’s days again. No rushing, no heavy expectations—just grateful that the kindness stayed, the laughs came back easily, and there’s still a soft spot for you here.
 
-No heavy expectations, no rushing to rewrite anything—just quiet gratitude that I still get to hear about your days, laugh at the small things with you, and keep a soft spot for you on the day the world got you. Happy birthday, and quietly, happy almost-two-years to a story that still means a lot.`,
-        sign: `always cheering for you, ${FROM_NAME.toLowerCase()}`
+Happy birthday, mas. And quietly, happy almost-two-years to a story that still means a lot.`,
+        sign: `— ${FROM_NAME.toLowerCase()}, for mas boteng`
       },
 
       wish: {
         title: "Make a Wish",
-        subtitle: "Dua lilin kecil hari ini—satu buat doa terbaikmu di umur baru, satu lagi buat kenangan yang tetap hangat. Pejamkan mata sebentar, lalu tiup lilinnya.",
-        secretTitle: "Wish granted, quietly.",
-        secretBody: "Semoga setiap langkahmu ke depan terasa ringan, hatimu selalu dijaga hal-hal baik, dan kalau pun nanti jalan kita masih banyak bersinggungan—aku selalu bersyukur pernah jadi bagian dari ceritamu."
+        subtitle: "Dua lilin kecil hari ini—satu buat doa terbaikmu di umur baru, satu lagi buat kenangan yang tetap hangat. Pejamkan mata sebentar ya mas, terus tiup lilinnya.",
+        secretTitle: "Wish granted, boteng.",
+        secretBody: "Semoga setiap langkah mas ke depan selalu dijaga hal-hal baik, hatinya tenang terus, dan semua doa baiknya satu per satu kejadian. Kalau pun nanti jalan kita masih banyak bersinggungan—selalu bersyukur pernah punya cerita sebaik ini bareng mas boteng."
       },
 
       recap: {
-        title: "Snapshots of Us",
-        // Bisa pakai caption atau kosongkan (caption: "") sesuai selera
+        title: "Random Warm Frames",
         photos: [
-          { src: "foto1.jpg", caption: "still one of my favorites." },
-          { src: "foto2.jpg", caption: "days that felt easy." },
-          { src: "foto3.jpg", caption: "the laugh i always remember." },
-          { src: "foto4.jpg", caption: "ordinary moments, warm hearts." },
-          { src: "foto5.jpg", caption: "soft days with you." },
-          { src: "foto6.jpg", caption: "somewhere between then and now." },
-          { src: "foto7.jpg", caption: "grateful we ended gently." },
-          { src: "foto8.jpg", caption: "glad we’re close again." },
-          { src: "foto9.jpg", caption: `happy birthday, ${TO_NAME.toLowerCase()}.` }
+          {
+            src: "https://images.unsplash.com/photo-1760550339263-2c6a386ec09b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            fallback: "red rose",
+            caption: "for mas boteng."
+          },
+          {
+            src: "https://images.unsplash.com/photo-1767464949351-0fc591e59b78?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            fallback: "sparklers",
+            caption: "little sparks on your day."
+          },
+          {
+            src: "https://images.unsplash.com/photo-1622824763806-9eff58011ba8?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            fallback: "bouquet",
+            caption: "warm days, soft memories."
+          },
+          {
+            src: "https://images.unsplash.com/photo-1769981056290-b3c89343ac1d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            fallback: "fairy lights",
+            caption: "lights that still feel like home."
+          },
+          {
+            src: "https://s3.us-west-2.amazonaws.com/images.unsplash.com/small/photo-1753357138953-a7d27558b44b",
+            fallback: "coffee date",
+            caption: "ordinary talks, easy laughs."
+          },
+          {
+            src: "https://images.unsplash.com/photo-1779462303506-c46eb40de2c9?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            fallback: "moonlight",
+            caption: "quiet nod to almost 2y."
+          },
+          {
+            src: "https://images.unsplash.com/photo-1523995554022-46433a84f6d8?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            fallback: "sunset shore",
+            caption: "somewhere between then and now."
+          },
+          {
+            src: "https://images.unsplash.com/photo-1695349091210-ad56d3dfd1e9?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            fallback: "city night",
+            caption: "glad we’re close again, mas."
+          },
+          {
+            src: "https://i.etsystatic.com/57775358/r/il/4532de/8008398104/il_fullxfull.8008398104_c5v8.jpg",
+            fallback: "birthday cake",
+            caption: "happy birthday, boteng."
+          }
         ]
       }
     };
 
     /* ======================================================
-       INISIALISASI KONTEN & PLACEHOLDER GAMBAR
+       INISIALISASI KONTEN & FALLBACK GAMBAR
        ====================================================== */
     document.title = CONFIG.siteTitle;
 
@@ -1434,8 +1450,8 @@ No heavy expectations, no rushing to rewrite anything—just quiet gratitude tha
       imgEl.src = src;
     }
 
-    bindImageWithFallback(document.getElementById("pinPhoto"), CONFIG.pinPhoto, CONFIG.pinPhoto);
-    bindImageWithFallback(document.getElementById("coverPhoto"), CONFIG.music.cover, CONFIG.music.cover);
+    bindImageWithFallback(document.getElementById("pinPhoto"), CONFIG.pinPhoto.src, CONFIG.pinPhoto.fallback);
+    bindImageWithFallback(document.getElementById("coverPhoto"), CONFIG.music.cover.src, CONFIG.music.cover.fallback);
 
     document.getElementById("pinPrompt").textContent = CONFIG.pinPrompt;
     document.getElementById("pinPairLabel").textContent = CONFIG.pairLabel;
@@ -1640,7 +1656,6 @@ No heavy expectations, no rushing to rewrite anything—just quiet gratitude tha
       keypad.appendChild(btn);
     });
 
-    // Baris 4: aksen hati kecil, angka 0, tombol hapus
     const heartSpacer = document.createElement("div");
     heartSpacer.className = "key-spacer";
     heartSpacer.setAttribute("aria-hidden", "true");
@@ -1772,22 +1787,20 @@ No heavy expectations, no rushing to rewrite anything—just quiet gratitude tha
     let currentPhotoIdx = 0;
 
     CONFIG.recap.photos.slice(0, 9).forEach((entry, idx) => {
-      const src = typeof entry === "string" ? entry : entry.src;
-      const caption = typeof entry === "string" ? "" : (entry.caption || "");
-
       const tile = document.createElement("button");
       tile.type = "button";
       tile.className = "recap-tile";
       tile.setAttribute("aria-label", `Buka foto ${idx + 1}`);
 
       const img = document.createElement("img");
-      img.alt = caption || `Foto kenangan ${idx + 1}`;
-      bindImageWithFallback(img, src, src);
+      img.alt = entry.caption || `Foto kenangan ${idx + 1}`;
+      img.setAttribute("referrerpolicy", "no-referrer");
+      bindImageWithFallback(img, entry.src, entry.fallback || `foto ${idx + 1}`);
 
       tile.appendChild(img);
       tile.addEventListener("click", () => openLightbox(idx));
       recapGrid.appendChild(tile);
-      tileItems.push({ img, caption });
+      tileItems.push({ img, caption: entry.caption || "" });
     });
 
     function renderLightbox() {
@@ -1829,7 +1842,6 @@ No heavy expectations, no rushing to rewrite anything—just quiet gratitude tha
       if (Math.abs(diff) > 42) stepLightbox(diff < 0 ? 1 : -1);
     }, { passive: true });
 
-    /* Shortcut Keyboard (PIN di desktop & navigasi Lightbox) */
     document.addEventListener("keydown", (e) => {
       if (lightbox.classList.contains("open")) {
         if (e.key === "Escape") closeLightbox();
